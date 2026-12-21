@@ -1,0 +1,12 @@
+# Patterns for files that should not be rendered as standalone output files.
+#
+# Patterns are regular expressions matched against the file name, anchored
+# at the start (like Python's re.match).
+
+# Skip partials and other files whose names start with "_".
+# They can still be pulled into other templates with {% include %}.
+- '^_.*'
+
+# Skip Emacs autosave files (#file#) and Vim swap files (file.swp).
+- '^#.*#$'
+- '^.*\.swp$'

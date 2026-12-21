@@ -1,0 +1,5 @@
+# Only keys listed here override defaults.yaml. Mappings are merged deeply,
+# so changing `colors.bg` leaves fg, accent, primary, secondary, font,
+# font_size, and use_bold inherited from defaults.yaml.
+colors:
+  bg: "#11111b"

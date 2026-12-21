@@ -1,0 +1,9 @@
+# Sets can override any top-level variable, including scalars such as `font`.
+# Everything not listed here (font_size, use_bold, ...) comes from defaults.yaml.
+colors:
+  bg: "#2e3440"
+  fg: "#eceff4"
+  accent: "#88c0d0"
+  primary: accent
+  secondary: "#b48ead"
+font: "FiraCode Nerd Font"

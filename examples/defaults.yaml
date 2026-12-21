@@ -1,0 +1,24 @@
+# Base variables for the examples.
+#
+# These values are loaded first. Variable sets only need to override the
+# keys they want to change; everything else is inherited from this file.
+
+# Nested variables are grouped under `colors` and accessed in templates as
+# `colors.bg`, `colors.fg`, and so on.
+colors:
+  bg: "#1e1e2e"         # Window background
+  fg: "#cdd6f4"         # Text foreground
+  accent: "#89b4fa"     # Highlight / selection color
+  # `primary` stores a key name from `colors`, not a color itself.
+  # A template can look up the color with `colors[colors.primary]`.
+  primary: accent
+  secondary: "#f5c2e7"
+
+# YAML values can use Jinja syntax and reference other variables.
+# Variable values are rendered once when the variable files are loaded,
+# so `n_primary` below becomes the value of `colors[colors.primary]`.
+n_primary: "{{ colors[colors.primary] }}"
+
+font: "JetBrainsMono Nerd Font"
+font_size: 11
+use_bold: true

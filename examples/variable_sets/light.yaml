@@ -1,0 +1,10 @@
+# A light palette. It overrides the same keys as dark.yaml, and also sets
+# `use_bold: false`, which turns off the `{% if use_bold %}` blocks in the
+# templates. `font` and `font_size` are still inherited from defaults.yaml.
+colors:
+  bg: "#f5f5f5"
+  fg: "#2e2e2e"
+  accent: "#1e66f5"
+  primary: accent
+  secondary: "#ea76cb"
+use_bold: false

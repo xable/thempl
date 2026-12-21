@@ -1,0 +1,13 @@
+# Nested variable set. Its name is the path under variable_sets/ without
+# the .yaml extension, so `thempl -l` lists it as `linux/waybar`.
+#
+# It adds an optional `waybar` mapping that is used by
+# templates/.config/waybar/style.css. In the CLI you can combine it with a
+# palette, for example:
+#   thempl ... examples/defaults.yaml dark linux/waybar
+waybar:
+  gap: 6
+  modules:
+    - clock
+    - battery
+    - tray
